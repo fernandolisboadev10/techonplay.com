@@ -52,7 +52,7 @@ At Sony's U.S. suggested prices, the **PS5 Pro is $899.99**, the **PS5 with a di
 
 If you already own a PS5 or Series X and your priority is smoother motion, keep the console you have for this release. If you're buying from scratch and tend to notice softer edges or shadow quality on a large 4K screen, the Pro's picture improvements are the reason to consider paying more. For a smaller screen or a tight budget, put more weight on the total price and the games you already own.
 
-Once you've picked a platform, our [guide to GTA 6's radio stations](/gta-6-vice-city-radio/) offers a spoiler-free way into Vice City. If you're holding out for a native PC release, Rockstar's launch announcement lists PS5 and Xbox Series X|S.
+Once you've picked a platform, our [guide to GTA 6's radio stations](/gta-6-vice-city-radio/) offers a spoiler-free way into Vice City. If you're holding out for a native PC release, Rockstar's launch announcement lists PS5 and [Xbox Series X|S](/xbox-series-x-vs-series-s/).
 
 ## Sources
 

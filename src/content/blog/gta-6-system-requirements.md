@@ -12,7 +12,7 @@ imageAlt: "GTA 6 System Requirements: Can Your PC Handle It? (Hardware Analysis)
 
 Your PC handled Cyberpunk 2077 on high settings. It chewed through Alan Wake 2. But **GTA 6 system requirements** are the question keeping PC gamers up at night, and the honest answer is more complicated than any spec sheet floating around right now.
 
-Rockstar drops GTA 6 on November 19, 2026, and the hype has reached a fever pitch few games ever touch. The catch nobody talks about enough: as of today, the game is confirmed only for PlayStation 5 and Xbox Series X|S, and as of October 30, with launch about three weeks away, Rockstar has still announced no PC release date and no official PC specs. Every “confirmed” chart you’ve seen online is a guess dressed up as fact.
+Rockstar drops GTA 6 on November 19, 2026, and the hype has reached a fever pitch few games ever touch. The catch nobody talks about enough: as of today, the game is confirmed only for PlayStation 5 and [Xbox Series X|S](/xbox-series-x-vs-series-s/), and as of October 30, with launch about three weeks away, Rockstar has still announced no PC release date and no official PC specs. Every “confirmed” chart you’ve seen online is a guess dressed up as fact.
 
 By the end of this guide, you’ll know exactly what’s real, what’s prediction, and how to build or upgrade a PC that’s ready the moment Rockstar finally announces the PC version.
 
