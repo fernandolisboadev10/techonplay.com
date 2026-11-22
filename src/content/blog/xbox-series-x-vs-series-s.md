@@ -6,7 +6,7 @@ category: "Reviews"
 date: 2026-11-22T17:55:00-05:00
 readingTime: "5 min"
 image: "./images/xbox-series-x-series-s-capa.webp"
-imageAlt: "Black Xbox Series X and white Xbox Series S consoles with their matching controllers"
+imageAlt: "Black Xbox Series X and white Xbox Series S with their controllers in a gaming room with green and purple lighting"
 tags: ["Xbox Series X", "Xbox Series S", "Xbox Game Pass", "Gaming Consoles"]
 ---
 
@@ -14,7 +14,7 @@ At U.S. list prices, the **512GB Xbox Series S costs $499.99** and the **1TB Xbo
 
 Both Xbox models run GTA 6. If Rockstar's game is the reason you're shopping, our breakdown of [GTA 6 performance across PS5 and Xbox](/gta-6-ps5-pro-60-fps/) shows what changes between consoles. If you're weighing a PC upgrade too, check [what Rockstar has confirmed about GTA 6 on PC](/gta-6-system-requirements/) before budgeting around estimated specs.
 
-*This guide relies on official specifications and retail listings, without original hands-on testing. Cover image courtesy of Microsoft.*
+*This guide relies on official specifications and retail listings, without original hands-on testing. The images are AI-generated editorial illustrations.*
 
 ## What does the Series X upgrade buy?
 
@@ -30,9 +30,9 @@ Resolution and frame rate depend on the game and the selected graphics mode. You
 
 ## Buy the Series S if you play at 1080p
 
-![White 512GB Xbox Series S next to its matching wireless controller](./images/xbox-series-s-512gb.webp)
+![White Xbox Series S and wireless controller on a gaming desk with a monitor and purple lighting](./images/xbox-series-s-512gb.webp)
 
-*The compact 512GB Series S is an all-digital console. Image courtesy of Microsoft.*
+*The compact 512GB Series S is an all-digital console.*
 
 A Series S pairs well with a 1080p bedroom TV or monitor. Microsoft's reference resolution is 1440p, and developers can adjust resolution and settings to suit each game. If you're playing from the couch on a smaller screen and buying digitally anyway, the standard Series S leaves more of your budget for games.
 
@@ -40,9 +40,9 @@ The **512GB SSD** is the compromise you'll run into first if you play several bi
 
 ## Buy the Series X for 4K or a disc library
 
-![Black 1TB Xbox Series X with a disc slot and matching wireless controller](./images/xbox-series-x-1tb.webp)
+![Black Xbox Series X with a disc slot and wireless controller in a gaming room with green lighting](./images/xbox-series-x-1tb.webp)
 
-*The 1TB Carbon Black Series X includes a disc drive. Image courtesy of Microsoft.*
+*The 1TB Carbon Black Series X includes a disc drive.*
 
 A Series X gives developers more graphics headroom. On a large 4K TV, that can translate into a sharper picture or additional visual options, depending on the game. The bigger model also starts with 1TB, so you have more room before you'll need to manage installs.
 
@@ -50,9 +50,9 @@ The disc drive matters if you own supported games on disc or buy secondhand. It 
 
 ## Quick Resume, Game Pass, and the cost beyond the console
 
-![Xbox dashboard displaying the Quick Resume menu on a TV](./images/xbox-quick-resume.webp)
+![Black Xbox controller in the foreground with a game landscape on the TV behind it](./images/xbox-quick-resume.webp)
 
-*Quick Resume lets you pick up where you left off in supported games. Image courtesy of Microsoft.*
+*Quick Resume lets you pick up where you left off in supported games.*
 
 Both consoles have Quick Resume. If you share a console or bounce between two single-player games, that means less time navigating menus before getting back to a session. Games that rely on a live connection may need to reconnect after you resume.
 
