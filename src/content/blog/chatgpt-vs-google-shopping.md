@@ -5,6 +5,8 @@ description: "Use ChatGPT to shortlist products, Google Shopping to check price 
 category: "Tools"
 date: 2026-11-27
 readingTime: "5 min"
+image: "./images/chatgpt-vs-google-shopping-hero.webp"
+imageAlt: "Black wireless headphones beside a price tag and a phone displaying a price history chart"
 ---
 
 Say a pair of headphones is marked down to $129. The price tag says you’re saving $70. If the same model regularly sells for $139, the sale saves you $10 against the price you’d usually pay. Add $12 in shipping and you might be better off buying it somewhere else.
