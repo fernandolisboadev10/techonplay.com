@@ -14,7 +14,7 @@ Google shipped three Gemini Flash models in six weeks, renamed NotebookLM, and p
 
 The pace picked up after Google I/O on May 19. Gemini Omni turned video into a conversation, Gemini Spark became a 24/7 agent, and Antigravity replaced Gemini CLI. Gemini 3.8 Flash followed on September 2 and Gemini 3.8 Live on September 15, and on October 13 Gemini 4 Argon reached paying subscribers.
 
-This guide ranks the 10 Google AI tools worth your time in September 2026. You get what each one does, what it costs, who should skip it, and the official link to start. Features and prices reflect what Google published as of October 26, 2026.
+This guide ranks the 10 Google AI tools worth your time in September 2026. You get what each one does, what it costs, who should skip it, and the official link to start. Features and prices reflect what Google published as of October 26, 2026. If you’re comparing holiday deals, see [how to check price history and track a model in Google Shopping](/chatgpt-vs-google-shopping/).
 
 ## What Changed in Google AI Since May
 

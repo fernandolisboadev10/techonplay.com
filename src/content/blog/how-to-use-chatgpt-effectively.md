@@ -14,7 +14,7 @@ Most people learn **how to use ChatGPT effectively** the hard way: they type a v
 
 ChatGPT looks very different from a year ago. GPT-6 Astra launched on September 3, GPT-6 Sol and Luna followed on September 22, and Free users get unlimited text chats on Luna. Even OpenAI’s own prompting guide has changed its tune: stop overengineering and start with the result you want. Model names and limits move fast (this page was last checked on November 1, 2026), so confirm what your own model picker shows.
 
-Below you’ll find nine rules, three copy-ready prompts, a plan comparison, and a short FAQ. Everything is built on OpenAI’s July 2026 prompting guidance and the current release notes, not on recycled 2023 advice.
+Below you’ll find nine rules, three copy-ready prompts, a plan comparison, and a short FAQ. Everything is built on OpenAI’s July 2026 prompting guidance and the current release notes, not on recycled 2023 advice. For a shopping example, see [how to build a shortlist in ChatGPT and check prices in Google Shopping](/chatgpt-vs-google-shopping/).
 
 ## Rule 1: Match the Mode to the Job
 
