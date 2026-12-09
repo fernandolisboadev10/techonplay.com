@@ -6,6 +6,8 @@ category: "Gaming"
 date: 2026-12-08T18:00:00-05:00
 readingTime: "4 min"
 tags: ["Star Wars", "Magic: The Gathering", "MTG Arena", "Universes Beyond"]
+image: "./images/star-wars-mtg-hero.webp"
+imageAlt: "Editorial illustration of three sci-fi trading cards, with twin suns over desert dunes on the center card and a tablet behind them"
 ---
 
 **Star Wars is coming to Magic: The Gathering in 2027 as a physical card set and on MTG Arena.** Lucasfilm and Wizards of the Coast announced a multi-year collaboration on December 8, with the first set due during the year of the original film’s 50th anniversary. Lucasfilm expects to share more details in early 2027. The release month, card list, and MTG Arena launch date are still open questions.
