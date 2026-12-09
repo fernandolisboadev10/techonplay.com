@@ -141,6 +141,7 @@ Bookmark this page. We’ll update every tier the second official specs land.
 
 ## Related Reading
 
+- [Star Wars MTG’s 2027 release window and confirmed MTG Arena plans](/star-wars-mtg/)
 - [GTA 6 console resolutions and frame-rate targets](/gta-6-ps5-pro-60-fps/)
 - [GTA 6's radio stations and how to hear them before launch](/gta-6-vice-city-radio/)
 - [Best Gaming PC for AI and Gaming in 2026: 4 Builds That Deliver](/best-gaming-pc-ai-and-gaming-2026/)

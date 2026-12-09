@@ -84,3 +84,4 @@ These are November 2026 listing prices. Check availability and your checkout tot
 - [GTA 6 console performance on Xbox Series X, Series S, and PS5](/gta-6-ps5-pro-60-fps/)
 - [What we know about GTA 6 on PC](/gta-6-system-requirements/)
 - [How AI upscaling works on PS5](/ps5-qssr-ai-upscaling-explained/)
+- [Star Wars Magic’s physical set and MTG Arena release plans](/star-wars-mtg/)
