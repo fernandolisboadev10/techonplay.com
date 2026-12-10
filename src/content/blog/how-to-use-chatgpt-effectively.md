@@ -4,7 +4,7 @@ seoTitle: "How to Use ChatGPT Effectively: 9 Rules That Work"
 description: "Learn how to use ChatGPT effectively with 9 proven rules, copy-ready prompts, and 2026 model tips for GPT-6 Astra, Sol, and Luna."
 category: "Guides"
 date: 2026-09-28
-updated: 2026-11-01T19:20:00-05:00
+updated: 2026-12-10T12:49:07-05:00
 readingTime: "9 min"
 image: "./images/How-to-Use-ChatGPT-Effectively.webp"
 imageAlt: "How to Use ChatGPT Effectively"
@@ -23,7 +23,7 @@ Before you write a single word, decide where the job belongs. OpenAI now draws a
 -   ⚡ **Chat** handles quick questions, rewording, and short drafts.
 -   💼 **Work** handles tasks that pull from several sources, make changes, or produce bigger deliverables like reports.
 
-Work burns more credits. Save it for jobs where the time you gain justifies the cost.
+Work burns more credits. Save it for jobs where the time you gain justifies the cost. For a broader look at tasks agents can handle across connected tools, see our [guide to AI agents for everyday tasks](/ai-agents-everyday-tasks/).
 
 Your plan also decides which model answers you:
 
