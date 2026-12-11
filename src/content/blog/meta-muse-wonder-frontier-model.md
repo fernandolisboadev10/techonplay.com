@@ -15,6 +15,8 @@ imageAlt: "Developer's desk with a laptop showing blurred code and a notebook, i
 
 Most of that claim comes from Meta's own benchmarks, and early users on Hacker News are already pushing back. So here is a plain-English look at what Muse Wonder is, what it costs, how much of it you can actually use today, and whether it should change anything about the AI tools you already pay for.
 
+If you're looking for the consumer app, our [guide to using Meta's Muse AI agent](/meta-muse-ai-everyday-uses/) shows how to give it tasks such as comparing travel options or checking your calendar.
+
 ## What Is Muse Wonder?
 
 Muse Wonder is the newest model from Meta Superintelligence Labs, the division Meta rebuilt around Alexandr Wang. [TechCrunch describes it](https://techcrunch.com/2026/10/12/meta-releases-its-first-frontier-model-muse-wonder/) as Meta's first frontier model since that reorganization. It sits above Muse Spark, an earlier model built mainly for low latency. Meta says Wonder scores higher on benchmarks and handles harder work such as complex coding.

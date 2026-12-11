@@ -15,6 +15,8 @@ That pitch comes with a catch: an agent can only act on your behalf if you give 
 
 The best way to try an agent is to start with work it can prepare for you, then keep the final decision in your hands. If you are still getting the most out of chatbots, start with our guide to [using ChatGPT effectively](/how-to-use-chatgpt-effectively/). Before connecting accounts, read [how to protect your data from AI chatbots](/how-to-protect-your-data-from-ai-chatbots/).
 
+If you're ready to try a specific agent, our [guide to using Meta's Muse for everyday tasks](/meta-muse-ai-everyday-uses/) includes copyable prompts for shopping, schedules, and trip research.
+
 ## Chatbots answer. Agents try to act.
 
 A chatbot responds to a prompt and waits. An AI agent can take a broader goal, break it into steps, and use tools that you make available. Depending on the product, those tools might include a browser, a calendar, email, or files.
