@@ -17,6 +17,8 @@ The best way to try an agent is to start with work it can prepare for you, then 
 
 If you're ready to try a specific agent, our [guide to using Meta's Muse for everyday tasks](/meta-muse-ai-everyday-uses/) includes copyable prompts for shopping, schedules, and trip research.
 
+For an example of an agent working directly in desktop apps, see [what ChatGPT Skydive can do on a Mac and how to stop it](/chatgpt-skydive-mac-voice-control/).
+
 ## Chatbots answer. Agents try to act.
 
 A chatbot responds to a prompt and waits. An AI agent can take a broader goal, break it into steps, and use tools that you make available. Depending on the product, those tools might include a browser, a calendar, email, or files.

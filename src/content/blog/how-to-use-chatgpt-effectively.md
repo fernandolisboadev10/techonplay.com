@@ -16,6 +16,8 @@ ChatGPT looks very different from a year ago. GPT-6 Astra launched on September 
 
 Below you’ll find nine rules, three copy-ready prompts, a plan comparison, and a short FAQ. Everything is built on OpenAI’s July 2026 prompting guidance and the current release notes, not on recycled 2023 advice. For a shopping example, see [how to build a shortlist in ChatGPT and check prices in Google Shopping](/chatgpt-vs-google-shopping/).
 
+If you use a Mac, see [how ChatGPT Skydive follows voice commands and which plans include it](/chatgpt-skydive-mac-voice-control/).
+
 ## Rule 1: Match the Mode to the Job
 
 Before you write a single word, decide where the job belongs. OpenAI now draws a clear line between two modes. Deciding between plans? See [Perplexity Pro vs ChatGPT Plus](/perplexity-pro-vs-chatgpt-plus-2026/). If you want the basics first, read [what GPT stands for](/what-does-gpt-stand-for/).
