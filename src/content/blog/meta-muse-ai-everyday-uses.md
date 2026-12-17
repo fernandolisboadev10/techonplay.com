@@ -14,7 +14,7 @@ You have three tabs open for a weekend trip, a return deadline buried in your in
 
 The permissions matter as much as the prompt. Our [guide to delegating everyday tasks to AI agents](/ai-agents-everyday-tasks/) explains which jobs to hand off first, and our [guide to protecting your data from AI chatbots](/how-to-protect-your-data-from-ai-chatbots/) covers what to check before connecting accounts. For the technology behind the product, see our [breakdown of Meta's Muse Wonder model](/meta-muse-wonder-frontier-model/).
 
-Here are nine jobs you can give Muse, with a prompt for each one. For anything involving money, reservations, or messages, review the details before approving an action.
+Here are nine jobs you can give Muse, with a prompt for each one. If you're setting up the app for the first time, see [what Muse AI can do and which permissions it needs](/what-is-muse-ai/). For anything involving money, reservations, or messages, review the details before approving an action.
 
 ## 1. Watch for a price drop
 

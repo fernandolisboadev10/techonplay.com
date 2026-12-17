@@ -15,7 +15,7 @@ That pitch comes with a catch: an agent can only act on your behalf if you give 
 
 The best way to try an agent is to start with work it can prepare for you, then keep the final decision in your hands. If you are still getting the most out of chatbots, start with our guide to [using ChatGPT effectively](/how-to-use-chatgpt-effectively/). Before connecting accounts, read [how to protect your data from AI chatbots](/how-to-protect-your-data-from-ai-chatbots/).
 
-If you're ready to try a specific agent, our [guide to using Meta's Muse for everyday tasks](/meta-muse-ai-everyday-uses/) includes copyable prompts for shopping, schedules, and trip research.
+If you're ready to try a specific agent, see [how Meta's Muse AI works](/what-is-muse-ai/) and try these [copyable Muse prompts for shopping, schedules, and trip research](/meta-muse-ai-everyday-uses/).
 
 For an example of an agent working directly in desktop apps, see [what ChatGPT Skydive can do on a Mac and how to stop it](/chatgpt-skydive-mac-voice-control/).
 
