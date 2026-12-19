@@ -5,7 +5,7 @@ description: "These five YouTube channels can help you learn AI, Python, prompts
 category: "AI"
 date: 2026-12-19T18:38:00-05:00
 readingTime: "6 min"
-image: "./images/5-youtube-channels-learn-ai.webp"
+image: "./images/5-youtube-channels-learn-ai-v2.png"
 imageAlt: "A person studying artificial intelligence on a laptop with code, diagrams, and a video lesson on screen"
 tags: ["Artificial Intelligence", "YouTube", "Programming", "Automation", "Education"]
 ---
