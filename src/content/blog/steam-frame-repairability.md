@@ -4,7 +4,7 @@ seoTitle: "Steam Frame Repairability: What iFixit Found"
 description: "See how repairable Valve's Steam Frame really is: magnetic lenses and a modular nose bridge, but a glued battery and a fan buried deep inside."
 category: "Gaming"
 date: 2026-09-29
-updated: 2026-11-06T19:16:00-05:00
+updated: 2026-12-23T16:42:00-05:00
 readingTime: "6 min"
 tags: ["Steam Frame", "Valve", "VR", "iFixit"]
 image: "./images/steam-frame-repairability.webp"
@@ -112,6 +112,8 @@ Yes. iFixit will sell replacement parts and publish repair guides through the Va
 ## The Bottom Line
 
 Valve built a headset that opens up like a device meant to last, then glued in the one part that will age first. It is a strong start and a fixable flaw. Keep an eye on the Valve Repair Hub, and if you're buying at $1,059, ask whether you can live with a hard battery swap in a few years.
+
+For a separate look at software purchases, see our [Steam Winter Sale games under $10](/steam-winter-sale-2026-under-10/). That list covers PC games and their requirements; it does not establish Steam Frame or VR compatibility.
 
 **Sources:** [vr.org on the iFixit teardown](https://vr.org/articles/steam-frame-ifixit-teardown-battery-glued-fan-2026), [TechPowerUp](https://www.techpowerup.com/353017/ifixit-tears-down-steam-frame-and-confirms-replacement-parts-incoming), [Dexerto on price and release](https://www.dexerto.com/gaming/valve-reveals-steam-frame-price-and-release-date-starting-at-1059-3408909/) | [iFixit teardown](https://www.ifixit.com/News/119488/steam-frame-teardown-were-fans-except-of-the-fan) | [Engadget](https://engadget.com/2281207/steam-frame-teardown-reveals-one-problem-repairs/).
 
