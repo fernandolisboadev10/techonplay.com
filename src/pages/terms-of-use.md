@@ -54,4 +54,4 @@ TechOnPlay reserves the right to revise these Terms at any time as it sees fit. 
 
 If you have any questions about these Terms of Use, please contact us:
 
-**Email:** [techonplay@gmail.com](mailto:techonplay@gmail.com)
+**Email:** [contato.techonplay@gmail.com](mailto:contato.techonplay@gmail.com)

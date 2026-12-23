@@ -67,4 +67,4 @@ TechOnPlay does not knowingly collect any Personal Identifiable Information from
 
 If you have any questions about this Privacy Policy, please contact us via email:
 
-**Email:** [techonplay@gmail.com](mailto:techonplay@gmail.com)
+**Email:** [contato.techonplay@gmail.com](mailto:contato.techonplay@gmail.com)

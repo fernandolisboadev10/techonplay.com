@@ -52,4 +52,4 @@ We may update our Cookie Policy from time to time. We encourage you to review th
 
 If you have any questions about our use of cookies, please contact us:
 
-**Email:** [techonplay@gmail.com](mailto:techonplay@gmail.com)
+**Email:** [contato.techonplay@gmail.com](mailto:contato.techonplay@gmail.com)
