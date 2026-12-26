@@ -118,6 +118,8 @@ Tell us in the comments which build tier matches your setup, or which AI tools y
 
 Already have a working PC and want to spend less on games? Our [Steam Winter Sale picks under $10](/steam-winter-sale-2026-under-10/) compare six discounted games by play style, with US prices and published PC requirements.
 
+Looking for something to play on your existing build? Our [Epic Games free games guide](/epic-games-free-games/) explains the current PC giveaway and how to claim it.
+
 ## Sources
 
 - [Tom’s Hardware: Nvidia RTX 50 Super GPUs are reportedly stuck in limbo due to GDDR7 pricing](https://www.tomshardware.com/pc-components/gpus/nvidia-rtx-50-super-gpus-are-reportedly-ready-but-stuck-in-limbo-due-to-excessive-gddr7-pricing-3gb-gddr7-module-costs-triple-the-price-of-2gb)

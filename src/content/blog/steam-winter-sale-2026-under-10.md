@@ -79,6 +79,8 @@ Valve lists the event from **December 17, 2026, through January 4, 2027, at 10 a
 
 If a game turns out to be a poor technical fit, Steam's standard refund window generally covers purchases within **14 days** with **less than two hours played**. Conditions and exceptions apply, and requests go through Steam Support. Review the policy before relying on it as a way to try a game.
 
+Before spending your budget, check our [Epic Games free games guide](/epic-games-free-games/) for the current giveaway and its US claim deadline.
+
 ## Sources
 
 - [Valve: Steam Winter Sale 2026 dates](https://partner.steamgames.com/doc/marketing/upcoming_events/2026_winter_sale)
